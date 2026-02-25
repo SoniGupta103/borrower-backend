@@ -1,0 +1,15 @@
+from django.contrib import admin
+from .models import PersonalLoanApplication,BusinessLoanApplication
+from .models import EducationLoanApplication,ConsumerDurableLoanApplication,GoldLoanApplication
+from .models import LoanAgainstPropertyApplication,VehicleLoanApplication,LoanAgainstSecuritiesApplication
+from .models import SupplyChainFinancingApplication
+
+admin.site.register(PersonalLoanApplication)
+admin.site.register(BusinessLoanApplication)
+admin.site.register(EducationLoanApplication)
+admin.site.register(ConsumerDurableLoanApplication)
+admin.site.register(GoldLoanApplication)
+admin.site.register(LoanAgainstPropertyApplication)
+admin.site.register(VehicleLoanApplication)
+admin.site.register(LoanAgainstSecuritiesApplication)
+admin.site.register(SupplyChainFinancingApplication)
