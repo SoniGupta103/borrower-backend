@@ -20,5 +20,6 @@ from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('dashboard.urls')),
-     path('new_loans/', include('new_loans.urls')),
+    path('new_loans/', include('new_loans.urls')),
+    path('kyc_verification/', include('kyc_verification.urls')),
 ]

@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'rest_framework',
     'dashboard',
     'new_loans',
+    'kyc_verification',
 ]
 
 
